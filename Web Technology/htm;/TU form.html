@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribhuvan University Examination Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <form class="main-form" action="#" method="post" enctype="multipart/form-data">
+
+        <!-- CONTAINER 1: UNIVERSITY HEADER -->
+        <div class="container header-container">
+
+            <div class="logo">
+                <img src="tu logo.png" width="100" height="120" alt="TU Logo">
+            </div>
+
+            <div class="university-heading">
+                <h2>TRIBHUVAN UNIVERSITY</h2>
+                <h3>Institute of Science and Technology</h3>
+                <h4>Examination Form for the Semester Exam of Bachelor Degree</h4>
+                <h4>Academic Year: 2026/2027</h4>
+            </div>
+
+            <div align="right">
+                <b>Student Photo:</b>
+                <div align="right">
+                    <img class="img-fluid hover-lift photo-box" src="photo copy.jpg" width="100" height="120"
+                    alt="Student Photo">
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- CONTAINER 2: STUDENT INFORMATION -->
+        <div class="container student-container">
+
+            <h3>STUDENT INFORMATION</h3>
+
+            <div class="form-row">
+                <label>Examination Roll No.:</label>
+                <input type="text" name="rollNo" required>
+            </div>
+
+            <div class="form-row">
+                <label>Full Name (in Block Letters):</label>
+                <input type="text" name="fullName" required>
+            </div>
+
+            <div class="form-row">
+                <label>T.U. Registration No.:</label>
+                <input type="text" name="registrationNo" required>
+            </div>
+
+            <div class="semester-row">
+
+                <label>Semester:</label>
+
+                <select name="semester" required>
+                    <option value="">Select Semester</option>
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                    <option>3rd Semester</option>
+                    <option>4th Semester</option>
+                    <option>5th Semester</option>
+                    <option>6th Semester</option>
+                    <option>7th Semester</option>
+                    <option>8th Semester</option>
+                </select>
+
+                <div class="exam-type">
+                    <label>
+                        <input type="checkbox" name="examType" value="Full">
+                        Full
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="examType" value="Partial">
+                        Partial
+                    </label>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTAINER 3: SUBJECT INFORMATION -->
+        <div class="container subject-container">
+
+            <h3>SUBJECT INFORMATION</h3>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th rowspan="2">S.N.</th>
+                        <th rowspan="2">Code No.</th>
+                        <th rowspan="2">Course Title</th>
+                        <th colspan="2">Assessment (40%)</th>
+                    </tr>
+
+                    <tr>
+                        <th>Internal</th>
+                        <th>Practical</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1.</td>
+                        <td><input type="text" name="code1"></td>
+                        <td><input type="text" name="subject1"></td>
+                        <td><input type="number" name="internal1"></td>
+                        <td><input type="number" name="practical1"></td>
+                    </tr>
+
+                    <tr>
+                        <td>2.</td>
+                        <td><input type="text" name="code2"></td>
+                        <td><input type="text" name="subject2"></td>
+                        <td><input type="number" name="internal2"></td>
+                        <td><input type="number" name="practical2"></td>
+                    </tr>
+
+                    <tr>
+                        <td>3.</td>
+                        <td><input type="text" name="code3"></td>
+                        <td><input type="text" name="subject3"></td>
+                        <td><input type="number" name="internal3"></td>
+                        <td><input type="number" name="practical3"></td>
+                    </tr>
+
+                    <tr>
+                        <td>4.</td>
+                        <td><input type="text" name="code4"></td>
+                        <td><input type="text" name="subject4"></td>
+                        <td><input type="number" name="internal4"></td>
+                        <td><input type="number" name="practical4"></td>
+                    </tr>
+
+                    <tr>
+                        <td>5.</td>
+                        <td><input type="text" name="code5"></td>
+                        <td><input type="text" name="subject5"></td>
+                        <td><input type="number" name="internal5"></td>
+                        <td><input type="number" name="practical5"></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- CONTAINER 4: EXAMINATION DETAILS -->
+        <div class="container exam-container">
+
+            <h3>EXAMINATION DETAILS</h3>
+
+            <div class="form-row">
+                <label>Examination Center:</label>
+                <input type="text" name="examCenter" required>
+            </div>
+
+            <div class="receipt-section">
+                <label>Upload Examination Fee Receipt:</label>
+                <input type="file" name="feeReceipt"
+                       accept="image/*,.pdf" required>
+            </div>
+
+            <div class="form-buttons">
+                <input type="submit" value="Submit" class="submit-btn">
+                <input type="reset" value="Reset" class="reset-btn">
+            </div>
+
+        </div>
+
+    </form>
+
+</body>
+</html>

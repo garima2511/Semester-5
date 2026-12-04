@@ -1,0 +1,65 @@
+
+body {
+    background-color: #bfd4ce;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+}
+
+form {
+    width: 350px;
+    margin: auto;
+    background-color: #858b7d;
+    padding: 25px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 80%;
+    padding: 7px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.gender {
+    background-color: #bfd4ce;
+    padding: 8px;
+    border: 1px solid gray;
+    margin: 5px;
+}
+
+.hobbies {
+    background-color: #bfd4ce;
+    padding: 10px;
+    border: 1px solid gray;
+    margin: 5px;
+}
+
+input[type="submit"] {
+    width: 50%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #28616b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #194b55;
+}

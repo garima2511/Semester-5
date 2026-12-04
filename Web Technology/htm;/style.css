@@ -1,0 +1,332 @@
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eeeeee;
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+
+/* MAIN FORM BOX */
+
+.main-form {
+    width: 850px;
+    max-width: 100%;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+
+/* FOUR CONTAINERS */
+
+.container {
+    width: 100%;
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* CONTAINER 1: HEADER */
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 155px;
+    gap: 10px;
+}
+
+.logo {
+    width: 100px;
+    text-align: center;
+}
+
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.university-heading {
+    flex: 1;
+    text-align: center;
+}
+
+.university-heading h2 {
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.university-heading h3 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.university-heading h4 {
+    font-size: 15px;
+    margin: 7px 0;
+    text-decoration: underline;
+}
+
+.photo-box {
+    width: 100px;
+    height: 120px;
+    margin: 10px auto;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.photo-box input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.photo-box:hover {
+    background-color: lightblue;
+    border-color: bisque;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.photo-box:hover img {
+    opacity: 0.7;
+}
+
+/* CONTAINER 2: STUDENT INFORMATION */
+
+.container h3 {
+    font-size: 17px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.student-container {
+    padding: 15px 20px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 12px;
+}
+
+.form-row label {
+    min-width: 190px;
+    font-size: 15px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 6px;
+    border: none;
+    border-bottom: 1px dotted black;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.semester-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.semester-row select {
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.exam-type {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.exam-type label {
+    font-size: 15px;
+}
+
+
+/* CONTAINER 3: SUBJECT TABLE */
+
+.subject-container {
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table th,
+table td {
+    border: 1px solid black;
+    padding: 7px 5px;
+    font-size: 14px;
+}
+
+table th {
+    font-weight: bold;
+    background-color: #eeeeee;
+}
+
+table input {
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: center;
+    font-family: inherit;
+    font-size: 13px;
+    background: transparent;
+}
+
+
+/* CONTAINER 4: EXAMINATION DETAILS */
+
+.exam-container {
+    padding: 15px 20px;
+}
+
+.receipt-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.receipt-section label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.receipt-section input {
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.form-buttons input {
+    padding: 9px 30px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 8px;
+}
+
+.submit-btn {
+    background-color: rgb(31, 40, 216);
+}
+
+.reset-btn {
+    background-color: rgb(195, 3, 3);
+}
+
+.submit-btn:hover {
+    background-color: rgb(5, 5, 60);
+}
+
+.reset-btn:hover {
+    background-color: rgb(81, 4, 12);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .main-form {
+        padding: 10px;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo {
+        width: 70px;
+    }
+
+    .logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .university-heading {
+        min-width: 180px;
+    }
+
+    .university-heading h2 {
+        font-size: 18px;
+    }
+
+    .university-heading h3 {
+        font-size: 15px;
+    }
+
+    .university-heading h4 {
+        font-size: 12px;
+    }
+
+    .photo-box {
+        width: 80px;
+        height: 100px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .form-row input {
+        width: 100%;
+    }
+
+    .semester-row {
+        flex-wrap: wrap;
+    }
+
+    .exam-type {
+        margin-left: 0;
+    }
+
+    .subject-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 550px;
+    }
+
+}

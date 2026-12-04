@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Student Projects </title>
+        <style>
+            .table {
+                width: 80%;
+                margin: auto;
+                border: 1px solid black;
+            }
+
+            .row {
+                display:flex;
+                color: blue;
+            }
+
+            .cell {
+                width: 25%;
+                border: 1px solid black;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .heading {
+                back-ground-color: rgb(60, 136, 161);
+                font-weight: bold;
+            }
+
+            .row:nth-child(even) {
+                background-color: lightgray;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 80%;
+                margin: auto;
+            }
+
+            th, td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: center;
+            }
+
+            th {
+                background-color: rgb(33, 130, 162);
+                color: white;
+            }
+
+            tbody tr:nth-child(even) {
+                background-color: rgb(185, 179, 179);
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <h1 align = "center"> Projects Chosen by Students</h1>
+
+        <table border = "2" align = "center" >
+            <thead>
+                <tr>
+                    <th colspan="5"> Student Project Details </th>
+                </tr>
+
+                <tr>
+                    <th> S.N </th>
+                    <th> Project Name </th>
+                    <th> Student Name </th>
+                    <th> Exam Roll Number </th>
+                    <th> Remarks </th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td rowspan="2">1</td>
+                    <td rowspan="2">Blood Bank Management System</td>
+                    <td>Garima Neupane</td>
+                    <td>045</td>
+                    <td rowspan="2">Completed</td>
+                </tr>
+
+                <tr>
+                    <td> Krishna Prasad</td>
+                    <td> 046</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">2</td>
+                    <td rowspan="2">Library Management System</td>
+                    <td>Saurav Subedi</td>
+                    <td>049</td>
+                    <td rowspan="2">In Progress</td>
+                </tr>
+
+                <tr>
+                    <td> Hari Krishna</td>
+                    <td> 048</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">3</td>
+                    <td rowspan="2">Hospital Management System</td>
+                    <td>Sita Karki</td>
+                    <td>050</td>
+                    <td rowspan="2">Completed</td>
+                </tr>
+
+                <tr>
+                    <td> Bishnu Luitel</td>
+                    <td> 051</td>
+                </tr>
+
+                <tr>
+                    <td rowspan="2">4</td>
+                    <td rowspan="2">Hotel Management System</td>
+                    <td>Gopi Prasad</td>
+                    <td>053</td>
+                    <td rowspan="2">In Progress</td>
+                </tr>
+
+                <tr>
+                    <td> Dikshya Bhandari</td>
+                    <td> 054</td>
+                </tr>
+
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="4" align="right"> <b>Total Projects </b> </td>
+                    <td align="middle"> <b>4</b></td> 
+                </tr>
+            </tfoot>
+        </table>
+    </body>
+
+</html>
